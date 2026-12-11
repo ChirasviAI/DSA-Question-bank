@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VTU Question Paper & Scheme of Evaluation - 1BCS305</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    color: #1f2937;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 24px;
+  }
+  .paper-container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 48px;
+    border: 1px solid #d1d5db;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  }
+  .header-box {
+    border: 2px solid #111827;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+  }
+  .usn-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .usn-boxes {
+    display: inline-flex;
+    margin-left: 8px;
+  }
+  .usn-boxes span {
+    display: inline-block;
+    width: 22px;
+    height: 24px;
+    border: 1px solid #111827;
+    margin-left: -1px;
+  }
+  .university-title {
+    text-align: center;
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: #111827;
+  }
+  .exam-subtitle {
+    text-align: center;
+    margin: 4px 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+  }
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .meta-table td {
+    padding: 6px 10px;
+    border: 1px solid #111827;
+  }
+  .instructions {
+    background-color: #f9fafb;
+    border-left: 4px solid #1e3a8a;
+    padding: 10px 16px;
+    margin-bottom: 28px;
+    font-size: 13.5px;
+  }
+  .instructions strong {
+    color: #111827;
+  }
+  .instructions ol {
+    margin: 6px 0 0 0;
+    padding-left: 20px;
+  }
+  .module-banner {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 8px 14px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .question-block {
+    margin-bottom: 20px;
+  }
+  .q-header {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 4px;
+  }
+  .sub-q {
+    margin-bottom: 14px;
+  }
+  .sub-q-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #111827;
+  }
+  .marks-badge {
+    white-space: nowrap;
+    font-weight: 700;
+    color: #1e3a8a;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+  .eval-box {
+    margin-top: 8px;
+    margin-left: 18px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #0f766e;
+    padding: 12px 16px;
+    border-radius: 0 6px 6px 0;
+    font-size: 13.5px;
+  }
+  .eval-title {
+    font-weight: 700;
+    color: #0f766e;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .eval-box ul {
+    margin: 4px 0;
+    padding-left: 18px;
+  }
+  .eval-box li {
+    margin-bottom: 4px;
+  }
+  .or-divider {
+    text-align: center;
+    font-weight: 800;
+    font-size: 14px;
+    color: #4b5563;
+    margin: 20px 0;
+    position: relative;
+  }
+  .or-divider::before,
+  .or-divider::after {
+    content: "";
+    display: inline-block;
+    width: 42%;
+    height: 1px;
+    background: #9ca3af;
+    vertical-align: middle;
+    margin: 0 10px;
+  }
+  pre {
+    background: #1e293b;
+    color: #f8fafc;
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 12.5px;
+    overflow-x: auto;
+    margin: 8px 0;
+  }
+  code {
+    font-family: "Consolas", "Courier New", monospace;
+    background-color: #e2e8f0;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 12.5px;
+    color: #0f172a;
+  }
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0;
+    font-size: 13px;
+  }
+  table.data-table th,
+  table.data-table td {
+    border: 1px solid #94a3b8;
+    padding: 5px 8px;
+    text-align: left;
+  }
+  table.data-table th {
+    background-color: #e2e8f0;
+    font-weight: 700;
+  }
+  .matrix-display {
+    font-family: "Consolas", monospace;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 6px 0;
+    border-radius: 4px;
+  }
+  @media print {
+    body {
+      background: #ffffff;
+      padding: 0;
+    }
+    .paper-container {
+      box-shadow: none;
+      border: none;
+      padding: 0;
+      max-width: 100%;
+    }
+    .module-banner {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .eval-box {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="paper-container">
+
+  <!-- VTU HEADER -->
+  <div class="header-box">
+    <div class="usn-row">
+      USN:
+      <div class="usn-boxes">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+    <h1 class="university-title">Visvesvaraya Technological University, Belagavi</h1>
+    <div class="exam-subtitle">B.E. / B.Tech. Third Semester Model Question Paper &amp; Scheme of Evaluation</div>
+    <table class="meta-table">
+      <tr>
+        <td><strong>Course Code:</strong> 1BCS305</td>
+        <td><strong>Course Name:</strong> Data Structures and Algorithms</td>
+      </tr>
+      <tr>
+        <td><strong>Time:</strong> 3 Hours</td>
+        <td><strong>Max. Marks:</strong> 100</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- INSTRUCTIONS -->
+  <div class="instructions">
+    <strong>Note to Candidates &amp; Evaluators:</strong>
+    <ol>
+      <li>Answer any <strong>FIVE</strong> full questions, choosing <strong>ONE</strong> full question from each module.</li>
+      <li>Each module carries <strong>20 Marks</strong> (Total: 5 &times; 20 = 100 Marks).</li>
+      <li>Assume missing data suitably, if any, and state it clearly.</li>
+    </ol>
+  </div>
+
+  <!-- ==================== MODULE 1 ==================== -->
+  <div class="module-banner">
+    <span>MODULE – 1: Primitive &amp; Non-Primitive Data Structures, Sparse Matrix, and Pointers</span>
+    <span>20 Marks</span>
+  </div>
+
+  <div class="question-block">
+    <div class="q-header">Q.1</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Differentiate between primitive and non-primitive data structures with suitable examples.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Primitive Data Structures (2 Marks):</strong> Fundamental built-in data types directly operated upon by machine-level instructions. Examples: <code>int</code>, <code>float</code>, <code>char</code>, <code>double</code>, <code>pointer</code>.</li>
+          <li><strong>Non-Primitive Data Structures (2 Marks):</strong> Complex structures derived from primitive types that organize collections of homogeneous or heterogeneous data. Examples: Arrays, Linked Lists, Stacks, Queues, Trees, Graphs.</li>
+          <li><strong>Comparison Table (2 Marks — 0.5 Marks per parameter):</strong></li>
+        </ul>
+        <table class="data-table">
+          <tr><th>Parameter</th><th>Primitive Data Structures</th><th>Non-Primitive Data Structures</th></tr>
+          <tr><td>Definition</td><td>Built-in atomic data types</td><td>Derived structures storing collections</td></tr>
+          <tr><td>Memory Allocation</td><td>Fixed size known at compile time</td><td>Static or dynamic (contiguous/linked)</td></tr>
+          <tr><td>Null Value</td><td>Cannot hold NULL (except pointers)</td><td>Can be empty / NULL</td></tr>
+          <tr><td>Operations</td><td>Direct arithmetic/logical operations</td><td>Traversal, insertion, deletion, searching, sorting</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Define a Sparse Matrix. Explain the triplet (3-tuple) representation and write a C function to compute the fast transpose of a sparse matrix.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Definition (2 Marks):</strong> A matrix in which the majority of elements are zero, making standard 2D array storage memory-inefficient.</li>
+          <li><strong>Triplet Representation (2 Marks):</strong> Stored as a 2D array of size <code>(t + 1) &times; 3</code> where <code>t</code> is the count of non-zero elements. Row 0 stores <code>[total_rows, total_cols, total_non_zeros]</code>, and rows <code>1..t</code> store <code>[row_idx, col_idx, value]</code>.</li>
+          <li><strong>Fast Transpose C Function (4 Marks):</strong> Uses <code>rowTerms</code> (count per column) and <code>startingPos</code> (cumulative start index per column) to achieve <code>O(cols + elements)</code> time.</li>
+        </ul>
+<pre>typedef struct { int row, col, val; } term;
+
+void fastTranspose(term a[], term b[]) {
+    int rowTerms[100], startingPos[100];
+    int i, j, numCols = a[0].col, numTerms = a[0].val;
+    b[0].row = numCols; b[0].col = a[0].row; b[0].val = numTerms;
+    if (numTerms &gt; 0) {
+        for (i = 0; i &lt; numCols; i++) rowTerms[i] = 0;
+        for (i = 1; i &lt;= numTerms; i++) rowTerms[a[i].col]++;
+        startingPos[0] = 1;
+        for (i = 1; i &lt; numCols; i++)
+            startingPos[i] = startingPos[i - 1] + rowTerms[i - 1];
+        for (i = 1; i &lt;= numTerms; i++) {
+            j = startingPos[a[i].col]++;
+            b[j].row = a[i].col;
+            b[j].col = a[i].row;
+            b[j].val = a[i].val;
+        }
+    }
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Explain dangling pointers and memory leaks in C. Discuss the role of <code>malloc()</code>, <code>calloc()</code>, <code>realloc()</code>, and <code>free()</code> in dynamic memory management.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Dangling Pointer (2 Marks):</strong> A pointer pointing to a memory location that has already been deallocated via <code>free()</code>. Dereferencing causes undefined behavior. <em>Prevention:</em> Set <code>ptr = NULL;</code> immediately after <code>free(ptr);</code>.</li>
+          <li><strong>Memory Leak (2 Marks):</strong> Dynamically allocated heap memory whose reference pointer is lost or overwritten without calling <code>free()</code>, making it unreachable and un-reclaimable during program execution.</li>
+          <li><strong>Dynamic Allocation Functions (2 Marks — 0.5 Marks each):</strong>
+            <code>malloc(size)</code> allocates uninitialized bytes; <code>calloc(n, size)</code> allocates <code>n</code> blocks initialized to zero; <code>realloc(ptr, new_size)</code> resizes a previously allocated block; <code>free(ptr)</code> releases heap memory back to the OS.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="or-divider">OR</div>
+
+  <div class="question-block">
+    <div class="q-header">Q.2</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> What is a self-referential structure? Write a C program snippet using pointers and self-referential structures to create and display a singly linked list of 3 nodes.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Definition (2 Marks):</strong> A structure that contains at least one member which is a pointer to a structure of the same type.</li>
+          <li><strong>C Program Snippet (6 Marks: 2M struct &amp; allocation, 2M linking, 2M traversal):</strong></li>
+        </ul>
+<pre>struct Node {
+    int data;
+    struct Node *next;
+};
+
+void createAndDisplay() {
+    struct Node *head = (struct Node*)malloc(sizeof(struct Node));
+    struct Node *second = (struct Node*)malloc(sizeof(struct Node));
+    struct Node *third = (struct Node*)malloc(sizeof(struct Node));
+
+    head-&gt;data = 10;   head-&gt;next = second;
+    second-&gt;data = 20; second-&gt;next = third;
+    third-&gt;data = 30;  third-&gt;next = NULL;
+
+    struct Node *temp = head;
+    while (temp != NULL) {
+        printf("%d -&gt; ", temp-&gt;data);
+        temp = temp-&gt;next;
+    }
+    printf("NULL
+");
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Explain pointer arithmetic in C. Given <code>int arr[5] = {10, 20, 30, 40, 50};</code> stored starting at address <code>1000</code> (assuming <code>sizeof(int) = 4</code> bytes), evaluate <code>*(arr + 3)</code> and <code>(&amp;arr[4] - &amp;arr[1])</code>.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Pointer Arithmetic Rules (2 Marks):</strong> Adding/subtracting integer <code>k</code> to a pointer shifts the address by <code>k &times; sizeof(data_type)</code>. Subtracting two pointers of the same type yields the number of elements between them.</li>
+          <li><strong>Evaluation of <code>*(arr + 3)</code> (2 Marks):</strong> Address = <code>1000 + (3 &times; 4) = 1012</code>. Value at 1012 = <strong>40</strong>.</li>
+          <li><strong>Evaluation of <code>(&amp;arr[4] - &amp;arr[1])</code> (2 Marks):</strong> <code>(1016 - 1004) / 4</code> = <strong>3</strong> elements.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Convert the following 4&times;4 sparse matrix into its triplet representation and compute the memory saved compared to a standard 2D array (assume <code>int</code> = 2 bytes):<br>
+        <span class="matrix-display">[ 0  0  3  0 ]<br>[ 0  0  0  0 ]<br>[ 5  0  0  7 ]<br>[ 0  2  0  0 ]</span></span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Triplet Representation (4 Marks):</strong></li>
+        </ul>
+        <table class="data-table">
+          <tr><th>Index</th><th>Row</th><th>Column</th><th>Value</th></tr>
+          <tr><td>0 (Header)</td><td>4</td><td>4</td><td>4</td></tr>
+          <tr><td>1</td><td>0</td><td>2</td><td>3</td></tr>
+          <tr><td>2</td><td>2</td><td>0</td><td>5</td></tr>
+          <tr><td>3</td><td>2</td><td>3</td><td>7</td></tr>
+          <tr><td>4</td><td>3</td><td>1</td><td>2</td></tr>
+        </table>
+        <ul>
+          <li><strong>Space Calculation (2 Marks):</strong> Standard 2D array = <code>4 &times; 4 &times; 2 = 32 bytes</code>. Triplet array = <code>5 &times; 3 &times; 2 = 30 bytes</code>. <strong>Memory Saved = 2 bytes</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODULE 2 ==================== -->
+  <div class="module-banner">
+    <span>MODULE – 2: Stack</span>
+    <span>20 Marks</span>
+  </div>
+
+  <div class="question-block">
+    <div class="q-header">Q.3</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Define a Stack. Write C functions to implement <code>push()</code>, <code>pop()</code>, and <code>display()</code> operations on a stack using arrays, handling overflow and underflow conditions.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Definition (1 Mark):</strong> A linear data structure operating on the <strong>LIFO (Last-In, First-Out)</strong> principle where all insertions and deletions occur at one end called <code>top</code>.</li>
+          <li><strong>C Functions (7 Marks: 2.5M <code>push</code>, 2.5M <code>pop</code>, 2M <code>display</code>):</strong></li>
+        </ul>
+<pre>#define MAX 50
+int stack[MAX], top = -1;
+
+void push(int item) {
+    if (top == MAX - 1) { printf("Stack Overflow
+"); return; }
+    stack[++top] = item;
+}
+
+int pop() {
+    if (top == -1) { printf("Stack Underflow
+"); return -1; }
+    return stack[top--];
+}
+
+void display() {
+    if (top == -1) { printf("Stack is Empty
+"); return; }
+    for (int i = top; i &gt;= 0; i--) printf("%d ", stack[i]);
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Write an algorithm to convert an infix expression to a postfix expression using a stack. Trace the algorithm for: <code>(A + B) * (C - D / E) ^ F</code>.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Algorithm (4 Marks):</strong> Scan left-to-right; append operands to output; push <code>(</code>; on <code>)</code> pop until <code>(</code>; on operator pop operators with higher/equal precedence (strictly higher for right-associative <code>^</code>) before pushing current operator; pop remaining at end.</li>
+          <li><strong>Trace Table &amp; Result (4 Marks):</strong></li>
+        </ul>
+        <table class="data-table">
+          <tr><th>Token</th><th>Stack</th><th>Postfix Output</th><th>Token</th><th>Stack</th><th>Postfix Output</th></tr>
+          <tr><td>(</td><td>(</td><td></td><td>-</td><td>* ( -</td><td>A B + C</td></tr>
+          <tr><td>A</td><td>(</td><td>A</td><td>D</td><td>* ( -</td><td>A B + C D</td></tr>
+          <tr><td>+</td><td>( +</td><td>A</td><td>/</td><td>* ( - /</td><td>A B + C D</td></tr>
+          <tr><td>B</td><td>( +</td><td>A B</td><td>E</td><td>* ( - /</td><td>A B + C D E</td></tr>
+          <tr><td>)</td><td>Empty</td><td>A B +</td><td>)</td><td>*</td><td>A B + C D E / -</td></tr>
+          <tr><td>*</td><td>*</td><td>A B +</td><td>^</td><td>* ^</td><td>A B + C D E / -</td></tr>
+          <tr><td>(</td><td>* (</td><td>A B +</td><td>F</td><td>* ^</td><td>A B + C D E / - F</td></tr>
+          <tr><td>C</td><td>* (</td><td>A B + C</td><td>End</td><td>Empty</td><td><strong>A B + C D E / - F ^ *</strong></td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> List any four applications of stacks in computer science.</span>
+        <span class="marks-badge">[04 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (4 Marks — 1 Mark each)</div>
+        <ul>
+          <li>Function call management and recursion handling (Activation Records / Call Stack).</li>
+          <li>Infix-to-Postfix/Prefix conversion and expression evaluation in compilers.</li>
+          <li>Syntax parsing and delimiter/parenthesis balancing.</li>
+          <li>Backtracking algorithms (maze solving, DFS) and Undo/Redo operations in editors.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="or-divider">OR</div>
+
+  <div class="question-block">
+    <div class="q-header">Q.4</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Write an algorithm to evaluate a postfix expression using a stack and trace it for: <code>6 2 3 + - 3 8 2 / + * 2 ^ 3 +</code>.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Algorithm (4 Marks):</strong> Scan left-to-right; push operands onto stack; on operator, pop <code>op2 = pop()</code> then <code>op1 = pop()</code>, push <code>(op1 op op2)</code>; final stack element is the result.</li>
+          <li><strong>Step-by-Step Trace (4 Marks):</strong>
+            Push <code>6, 2, 3</code> &rarr; <code>+</code>: <code>2+3=5</code> (Stack: <code>6, 5</code>) &rarr; <code>-</code>: <code>6-5=1</code> (Stack: <code>1</code>) &rarr; Push <code>3, 8, 2</code> &rarr; <code>/</code>: <code>8/2=4</code> (Stack: <code>1, 3, 4</code>) &rarr; <code>+</code>: <code>3+4=7</code> (Stack: <code>1, 7</code>) &rarr; <code>*</code>: <code>1*7=7</code> (Stack: <code>7</code>) &rarr; Push <code>2</code> &rarr; <code>^</code>: <code>7^2=49</code> (Stack: <code>49</code>) &rarr; Push <code>3</code> &rarr; <code>+</code>: <code>49+3=52</code>. <strong>Final Result = 52</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Explain how two stacks can be efficiently implemented in a single 1D array of size <code>N</code>. Write C functions for <code>push1()</code> and <code>push2()</code>.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Concept (2 Marks):</strong> Stack 1 starts at index <code>0</code> (<code>top1 = -1</code>) and grows rightward; Stack 2 starts at index <code>N - 1</code> (<code>top2 = N</code>) and grows leftward. Full condition occurs only when both pointers meet: <code>top1 + 1 == top2</code>.</li>
+          <li><strong>C Functions (4 Marks — 2 Marks each):</strong></li>
+        </ul>
+<pre>int arr[N], top1 = -1, top2 = N;
+
+void push1(int x) {
+    if (top1 + 1 == top2) { printf("Overflow
+"); return; }
+    arr[++top1] = x;
+}
+
+void push2(int x) {
+    if (top1 + 1 == top2) { printf("Overflow
+"); return; }
+    arr[--top2] = x;
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Write a recursive C function for the Tower of Hanoi problem and trace all disk movements for <code>n = 3</code> disks (Source: A, Auxiliary: B, Destination: C).</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Recursive Function (3 Marks):</strong></li>
+        </ul>
+<pre>void toh(int n, char src, char aux, char dest) {
+    if (n == 1) {
+        printf("Move disk 1 from %c to %c
+", src, dest);
+        return;
+    }
+    toh(n - 1, src, dest, aux);
+    printf("Move disk %d from %c to %c
+", n, src, dest);
+    toh(n - 1, aux, src, dest);
+}</pre>
+        <ul>
+          <li><strong>Trace for n = 3 (3 Marks — all 7 moves):</strong>
+            1) Disk 1: A &rarr; C &nbsp; 2) Disk 2: A &rarr; B &nbsp; 3) Disk 1: C &rarr; B &nbsp; 4) Disk 3: A &rarr; C &nbsp; 5) Disk 1: B &rarr; A &nbsp; 6) Disk 2: B &rarr; C &nbsp; 7) Disk 1: A &rarr; C.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODULE 3 ==================== -->
+  <div class="module-banner">
+    <span>MODULE – 3: Queue</span>
+    <span>20 Marks</span>
+  </div>
+
+  <div class="question-block">
+    <div class="q-header">Q.5</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> What is the drawback of a simple linear queue implemented using arrays? Explain how a Circular Queue overcomes this drawback and write C functions for <code>insertCQ()</code> and <code>deleteCQ()</code>.</span>
+        <span class="marks-badge">[10 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (10 Marks)</div>
+        <ul>
+          <li><strong>Drawback of Linear Queue (2 Marks):</strong> Once <code>rear == MAX - 1</code>, no new elements can be inserted even if front slots were freed by deletions (False Overflow), leading to wasted memory.</li>
+          <li><strong>Circular Queue Mechanism (2 Marks):</strong> Wraps the rear pointer back to index <code>0</code> using modulo arithmetic: <code>rear = (rear + 1) % MAX</code> and <code>front = (front + 1) % MAX</code>.</li>
+          <li><strong>C Functions (6 Marks: 3M <code>insertCQ</code>, 3M <code>deleteCQ</code>):</strong></li>
+        </ul>
+<pre>int cq[MAX], front = -1, rear = -1;
+
+void insertCQ(int item) {
+    if ((rear + 1) % MAX == front) { printf("CQ Full
+"); return; }
+    if (front == -1) front = 0;
+    rear = (rear + 1) % MAX;
+    cq[rear] = item;
+}
+
+int deleteCQ() {
+    if (front == -1) { printf("CQ Empty
+"); return -1; }
+    int item = cq[front];
+    if (front == rear) front = rear = -1;
+    else front = (front + 1) % MAX;
+    return item;
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Define a Priority Queue. Distinguish between ascending and descending priority queues, and explain two implementation approaches.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Definition (2 Marks):</strong> A queue in which each element has an associated priority, and elements are served in order of priority rather than strict arrival order.</li>
+          <li><strong>Types (2 Marks):</strong> <em>Ascending Priority Queue</em> removes the element with the lowest priority key first; <em>Descending Priority Queue</em> removes the element with the highest priority key first.</li>
+          <li><strong>Implementations (2 Marks):</strong> (1) Unordered Array/List: <code>O(1)</code> insert, <code>O(n)</code> delete; (2) Ordered Array/List or Binary Heap: <code>O(log n)</code> insert &amp; delete in a heap.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> What is a Double-Ended Queue (Deque)? Differentiate between Input-Restricted and Output-Restricted Deques.</span>
+        <span class="marks-badge">[04 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (4 Marks)</div>
+        <ul>
+          <li><strong>Definition (2 Marks):</strong> A generalized linear list where insertion and deletion operations can be performed at both <code>front</code> and <code>rear</code> ends.</li>
+          <li><strong>Comparison (2 Marks):</strong> <em>Input-Restricted Deque</em> permits insertion at only one end but deletion at both ends; <em>Output-Restricted Deque</em> permits deletion at only one end but insertion at both ends.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="or-divider">OR</div>
+
+  <div class="question-block">
+    <div class="q-header">Q.6</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Write C functions to implement <code>enqueue()</code> and <code>dequeue()</code> operations of a queue using a singly linked list with <code>front</code> and <code>rear</code> pointers.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Structure &amp; Functions (8 Marks: 2M struct, 3M <code>enqueue</code>, 3M <code>dequeue</code>):</strong></li>
+        </ul>
+<pre>struct Node { int data; struct Node *next; };
+struct Node *front = NULL, *rear = NULL;
+
+void enqueue(int val) {
+    struct Node *newNode = (struct Node*)malloc(sizeof(struct Node));
+    newNode-&gt;data = val; newNode-&gt;next = NULL;
+    if (rear == NULL) { front = rear = newNode; return; }
+    rear-&gt;next = newNode;
+    rear = newNode;
+}
+
+int dequeue() {
+    if (front == NULL) { printf("Queue Underflow
+"); return -1; }
+    struct Node *temp = front;
+    int val = temp-&gt;data;
+    front = front-&gt;next;
+    if (front == NULL) rear = NULL;
+    free(temp);
+    return val;
+}</pre>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Trace the contents and <code>front</code>/<code>rear</code> indices of a Circular Queue of size 5 (indices 0 to 4) after each operation: (1) Insert 10, 20, 30, 40; (2) Delete twice; (3) Insert 50, 60; (4) Delete once; (5) Insert 70.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Step 1 (1 Mark):</strong> <code>[10, 20, 30, 40, _]</code> &rarr; <code>front = 0, rear = 3</code></li>
+          <li><strong>Step 2 (1.5 Marks):</strong> <code>[_, _, 30, 40, _]</code> &rarr; <code>front = 2, rear = 3</code> (10, 20 removed)</li>
+          <li><strong>Step 3 (1.5 Marks):</strong> <code>[60, _, 30, 40, 50]</code> &rarr; <code>front = 2, rear = 0</code></li>
+          <li><strong>Step 4 (1 Mark):</strong> <code>[60, _, _, 40, 50]</code> &rarr; <code>front = 3, rear = 0</code> (30 removed)</li>
+          <li><strong>Step 5 (1 Mark):</strong> <code>[60, 70, _, 40, 50]</code> &rarr; <code>front = 3, rear = 1</code></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Compare Stacks and Queues across four parameters: operational principle, active ends, pointer variables, and applications.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks — 1.5 Marks per row)</div>
+        <table class="data-table">
+          <tr><th>Parameter</th><th>Stack</th><th>Queue</th></tr>
+          <tr><td>Principle</td><td>LIFO (Last-In, First-Out)</td><td>FIFO (First-In, First-Out)</td></tr>
+          <tr><td>Active Ends</td><td>Single end (<code>top</code>) for both insert/delete</td><td>Two ends: insert at <code>rear</code>, delete at <code>front</code></td></tr>
+          <tr><td>Pointers Used</td><td>1 pointer (<code>top</code>)</td><td>2 pointers (<code>front</code> and <code>rear</code>)</td></tr>
+          <tr><td>Applications</td><td>Recursion, expression evaluation, DFS</td><td>CPU scheduling, printer spooling, BFS</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODULE 4 ==================== -->
+  <div class="module-banner">
+    <span>MODULE – 4: Trees</span>
+    <span>20 Marks</span>
+  </div>
+
+  <div class="question-block">
+    <div class="q-header">Q.7</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Define with neat examples: (i) Strictly Binary Tree, (ii) Complete Binary Tree, (iii) Height of a Tree, and (iv) Threaded Binary Tree.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks — 2 Marks each)</div>
+        <ul>
+          <li><strong>(i) Strictly Binary Tree:</strong> Every non-leaf (internal) node has either 0 or 2 children (no node has degree 1).</li>
+          <li><strong>(ii) Complete Binary Tree:</strong> All levels are completely filled except possibly the last level, where all nodes are as far left as possible.</li>
+          <li><strong>(iii) Height/Depth of a Tree:</strong> The number of edges (or nodes, depending on convention) on the longest path from the root node to a leaf node.</li>
+          <li><strong>(iv) Threaded Binary Tree:</strong> A binary tree in which <code>NULL</code> left/right pointers are replaced by special pointers (threads) pointing to the inorder predecessor or inorder successor for stack-free traversal.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Construct a Binary Search Tree (BST) for the keys: <code>45, 25, 65, 15, 35, 55, 75, 10, 30</code>. Write the Inorder, Preorder, and Postorder traversals of the resulting BST.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>BST Structure (5 Marks):</strong> Root = <code>45</code>; Left child of 45 = <code>25</code> (Left: <code>15</code> &rarr; Left: <code>10</code>; Right: <code>35</code> &rarr; Left: <code>30</code>); Right child of 45 = <code>65</code> (Left: <code>55</code>; Right: <code>75</code>).</li>
+          <li><strong>Inorder Traversal (1 Mark):</strong> <code>10, 15, 25, 30, 35, 45, 55, 65, 75</code></li>
+          <li><strong>Preorder Traversal (1 Mark):</strong> <code>45, 25, 15, 10, 35, 30, 65, 55, 75</code></li>
+          <li><strong>Postorder Traversal (1 Mark):</strong> <code>10, 15, 30, 35, 25, 55, 75, 65, 45</code></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Write recursive C functions for Inorder, Preorder, and Postorder tree traversals.</span>
+        <span class="marks-badge">[04 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (4 Marks: 1M base check + 1M per function)</div>
+<pre>void inorder(struct Node *r) {
+    if (r != NULL) { inorder(r-&gt;left); printf("%d ", r-&gt;data); inorder(r-&gt;right); }
+}
+void preorder(struct Node *r) {
+    if (r != NULL) { printf("%d ", r-&gt;data); preorder(r-&gt;left); preorder(r-&gt;right); }
+}
+void postorder(struct Node *r) {
+    if (r != NULL) { postorder(r-&gt;left); postorder(r-&gt;right); printf("%d ", r-&gt;data); }
+}</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="or-divider">OR</div>
+
+  <div class="question-block">
+    <div class="q-header">Q.8</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Construct the unique binary tree from the given traversals:<br>
+        <strong>Inorder:</strong> <code>D, B, E, A, F, C, G</code> &nbsp;|&nbsp; <strong>Preorder:</strong> <code>A, B, D, E, C, F, G</code><br>
+        Show intermediate steps and write the Postorder traversal.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Construction Steps (4 Marks):</strong> First Preorder element <code>A</code> is Root. Splitting Inorder at <code>A</code> gives Left Subtree <code>{D, B, E}</code> and Right Subtree <code>{F, C, G}</code>. Recursively, <code>B</code> is left child of <code>A</code> (with left <code>D</code>, right <code>E</code>), and <code>C</code> is right child of <code>A</code> (with left <code>F</code>, right <code>G</code>).</li>
+          <li><strong>Tree Diagram (2 Marks):</strong> Balanced 3-level binary tree rooted at <code>A</code>.</li>
+          <li><strong>Postorder Traversal (2 Marks):</strong> <code>D, E, B, F, G, C, A</code>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Explain the three cases of deleting a node from a Binary Search Tree (BST) with examples.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks — 2 Marks per case)</div>
+        <ul>
+          <li><strong>Case 1 (Leaf Node):</strong> Simply remove the node and set its parent's pointer to <code>NULL</code>.</li>
+          <li><strong>Case 2 (Node with One Child):</strong> Link the node's parent directly to the node's single child and free the deleted node.</li>
+          <li><strong>Case 3 (Node with Two Children):</strong> Find the node's <em>Inorder Successor</em> (minimum key in right subtree) or <em>Inorder Predecessor</em> (maximum key in left subtree), copy its value to the target node, and delete the duplicate successor/predecessor node.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Construct an Expression Tree for the postfix expression <code>a b + c d e + * *</code> and write its prefix form.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks)</div>
+        <ul>
+          <li><strong>Tree Construction (4 Marks):</strong> Push <code>a, b</code> &rarr; <code>+</code> pops both to form subtree <code>(a + b)</code>. Push <code>c, d, e</code> &rarr; <code>+</code> forms subtree <code>(d + e)</code> &rarr; first <code>*</code> joins <code>c</code> and <code>(d + e)</code> &rarr; second <code>*</code> becomes Root joining <code>(a + b)</code> on left and <code>(c * (d + e))</code> on right.</li>
+          <li><strong>Prefix Expression (2 Marks):</strong> <code>* + a b * c + d e</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODULE 5 ==================== -->
+  <div class="module-banner">
+    <span>MODULE – 5: Graph</span>
+    <span>20 Marks</span>
+  </div>
+
+  <div class="question-block">
+    <div class="q-header">Q.9</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Define a Graph. Explain Adjacency Matrix and Adjacency List representations using an example directed graph of 4 vertices, and compare their space complexities.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks)</div>
+        <ul>
+          <li><strong>Definition (1 Mark):</strong> A non-linear data structure <code>G = (V, E)</code> consisting of a finite non-empty set of vertices <code>V</code> and a set of edges <code>E</code> connecting pairs of vertices.</li>
+          <li><strong>Adjacency Matrix (3 Marks):</strong> A <code>4 &times; 4</code> binary matrix <code>A</code> where <code>A[i][j] = 1</code> if a directed edge exists from <code>i</code> to <code>j</code>, else <code>0</code>.</li>
+          <li><strong>Adjacency List (2 Marks):</strong> An array of 4 linked lists where entry <code>i</code> points to a linked list of vertices adjacent from vertex <code>i</code>.</li>
+          <li><strong>Space Complexity (2 Marks):</strong> Adjacency Matrix requires <code>O(|V|&sup2;)</code> space (suitable for dense graphs); Adjacency List requires <code>O(|V| + |E|)</code> space (optimal for sparse graphs).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Write algorithms for Breadth-First Search (BFS) and Depth-First Search (DFS) graph traversals.</span>
+        <span class="marks-badge">[08 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (8 Marks — 4 Marks each)</div>
+        <ul>
+          <li><strong>BFS Algorithm (4 Marks):</strong> Initialize <code>visited[] = 0</code>; mark start vertex <code>v</code> visited and enqueue <code>v</code>; while queue is not empty, dequeue <code>u</code>, print <code>u</code>, and for every unvisited neighbor <code>w</code> of <code>u</code>, mark <code>w</code> visited and enqueue <code>w</code>.</li>
+          <li><strong>DFS Algorithm (4 Marks):</strong> Initialize <code>visited[] = 0</code>; function <code>DFS(v)</code> marks <code>visited[v] = 1</code>, prints <code>v</code>, and for each adjacent vertex <code>w</code> of <code>v</code>, if <code>!visited[w]</code>, recursively calls <code>DFS(w)</code>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Define: (i) Complete Graph, (ii) Connected Component, (iii) In-degree &amp; Out-degree, and (iv) Cyclic Graph.</span>
+        <span class="marks-badge">[04 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (4 Marks — 1 Mark each)</div>
+        <ul>
+          <li><strong>(i) Complete Graph:</strong> An undirected graph in which every pair of distinct vertices is connected by a unique edge (<code>n(n-1)/2</code> edges).</li>
+          <li><strong>(ii) Connected Component:</strong> A maximal connected subgraph of an undirected graph.</li>
+          <li><strong>(iii) In-degree &amp; Out-degree:</strong> In a directed graph, <em>in-degree</em> is the number of edges entering a vertex, and <em>out-degree</em> is the number of edges leaving that vertex.</li>
+          <li><strong>(iv) Cyclic Graph:</strong> A graph containing at least one closed path (cycle) starting and ending at the same vertex.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="or-divider">OR</div>
+
+  <div class="question-block">
+    <div class="q-header">Q.10</div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>a)</strong> Given an undirected graph with vertices <code>{A, B, C, D, E, F}</code> and edges <code>(A-B), (A-C), (B-D), (B-E), (C-E), (D-F), (E-F)</code>, trace BFS and DFS traversals starting from <code>A</code> (visit neighbors in alphabetical order).</span>
+        <span class="marks-badge">[10 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (10 Marks — 5 Marks each)</div>
+        <ul>
+          <li><strong>BFS Trace (5 Marks):</strong>
+            Queue: <code>[A]</code> &rarr; Visit <code>A</code>, Enqueue <code>B, C</code> &rarr; Visit <code>B</code>, Enqueue <code>D, E</code> &rarr; Visit <code>C</code> (<code>E</code> already queued) &rarr; Visit <code>D</code>, Enqueue <code>F</code> &rarr; Visit <code>E</code> &rarr; Visit <code>F</code>.<br>
+            <strong>BFS Traversal Order:</strong> <code>A, B, C, D, E, F</code>.</li>
+          <li><strong>DFS Trace (5 Marks):</strong>
+            Start <code>A</code> &rarr; neighbor <code>B</code> &rarr; neighbor <code>D</code> &rarr; neighbor <code>F</code> &rarr; neighbor <code>E</code> &rarr; neighbor <code>C</code> (backtrack to <code>A</code>, all visited).<br>
+            <strong>DFS Traversal Order:</strong> <code>A, B, D, F, E, C</code>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>b)</strong> Differentiate between BFS and DFS across five parameters: data structure, traversal strategy, memory usage, shortest path optimality, and applications.</span>
+        <span class="marks-badge">[06 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (6 Marks — 1.2 Marks per row)</div>
+        <table class="data-table">
+          <tr><th>Parameter</th><th>Breadth-First Search (BFS)</th><th>Depth-First Search (DFS)</th></tr>
+          <tr><td>Data Structure</td><td>Queue (FIFO)</td><td>Stack (LIFO / Recursion)</td></tr>
+          <tr><td>Strategy</td><td>Level-by-level exploration</td><td>Deepest path first with backtracking</td></tr>
+          <tr><td>Memory Usage</td><td>Higher on wide graphs — <code>O(width)</code></td><td>Lower — proportional to depth <code>O(height)</code></td></tr>
+          <tr><td>Shortest Path</td><td>Guarantees shortest path in unweighted graphs</td><td>Does not guarantee shortest path</td></tr>
+          <tr><td>Applications</td><td>Shortest path, peer-to-peer networks, crawlers</td><td>Topological sort, cycle detection, maze solving</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="sub-q">
+      <div class="sub-q-text">
+        <span><strong>c)</strong> Explain the Incidence Matrix representation of a graph with a small example of 3 vertices and 3 edges.</span>
+        <span class="marks-badge">[04 Marks]</span>
+      </div>
+      <div class="eval-box">
+        <div class="eval-title">Scheme of Evaluation &amp; Answer Key (4 Marks)</div>
+        <ul>
+          <li><strong>Explanation (2 Marks):</strong> A <code>|V| &times; |E|</code> matrix where rows represent vertices and columns represent edges. For undirected graphs, <code>M[i][j] = 1</code> if vertex <code>v_i</code> is incident on edge <code>e_j</code>, else <code>0</code>.</li>
+          <li><strong>Example (2 Marks):</strong> For vertices <code>{V1, V2, V3}</code> and edges <code>e1=(V1,V2), e2=(V2,V3), e3=(V1,V3)</code>: Row V1 = <code>[1, 0, 1]</code>, Row V2 = <code>[1, 1, 0]</code>, Row V3 = <code>[0, 1, 1]</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
